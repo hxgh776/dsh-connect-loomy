@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.3 — 2026-12-26
+
+- 适配 DSH 0.3.0-rc.5：放开 `peerDependencies` 中 `@deepseek-ai/dsh-host-webserver`、`@deepseek-ai/dsh-llm`、`@deepseek-ai/dsh-llm-pi-ai` 的版本上限到 `>=0.3.0-rc.1 <0.4.0-0`。
+- 客户端移除对 `@deepseek-ai/dsh-client-ui-settings-plugins` 的注入声明（该包在 0.3 已移除）。
+
 ## 0.1.2 — 2026-11-16
 
 - 设置卡片层级调整：标题只保留产品名「Loomy（讯飞）」，原先拼在标题后的「复用本机已登录的 Loomy 账号」改为独立描述行（标题与描述分两行、两级字号）。
